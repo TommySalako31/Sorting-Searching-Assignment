@@ -49,6 +49,5 @@ Expected output: `3`.
 ## References and AI acknowledgement
 
 - [Codility: Sorting](https://app.codility.com/programmers/lessons/6-sorting/)
-- [Codility: Caterpillar Method](https://app.codility.com/programmers/lessons/15-caterpillar_method/)
-- OpenAI. (2026). ChatGPT [AI assistant]. Used for README preparation, algorithm analysis, and report assembly; the original Python solutions and handwritten pseudocode were completed independently, as reported by the student.
-- AI conversation: [Insert shared link to this ChatGPT conversation before submission]
+- OpenAI. (2026). ChatGPT [AI assistant]. Used for README preparation, algorithm analysis, and report assembly; the original Python solutions and handwritten pseudocode were completed independently.
+- AI conversation: https://chatgpt.com/share/6b1238a2-2be0-83e9-ba9c-ce3361f75631
